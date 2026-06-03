@@ -1,3 +1,15 @@
 ive got no clue what im doing, let's go!
 i have a question: when a character gets successively more important each book, what happens to their connections, and would the algorithm be able to figure it out?
 we're taking the example of ginny here: a sudden spike in the second book, and then a gradual increase in importance until the seventh book.
+
+[import pandas as pd
+import networkx as nx
+import matplotlib.pyplot as plt
+import time
+import os
+
+os.makedirs('images', exist_ok=True)
+
+BOOK_NAMES = ['Stone', 'Secrets', 'Azkaban', 'Fire', 'Phoenix', 'Prince', 'Hallows']
+
+print('Ready.')]
